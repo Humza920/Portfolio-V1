@@ -1,0 +1,146 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Welcome!",
+        "title_short_nav": "About Me",
+        "title_long_prefix": "Hello...",
+        "title_long": "I'm {{Humza Rehman}}"
+      }
+    }
+  },
+
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleInlineList",
+      "locales": {},
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc",
+        "display_as_list_if_width_is_lower_than": 380
+      },
+      "items": [
+        {
+          "id": 1,
+          "label": "Pakistan",
+          "link": { "href": "", "tooltipString": "" },
+          "faIcon": "pi pi-map-marker"
+        },
+        {
+          "id": 2,
+          "label": "humza.rehman.779@gmail.com",
+          "link": {
+            "href": "mailto:humza.rehman.779@gmail.com",
+            "tooltipString": "email_me"
+          },
+          "faIcon": "fa-regular fa-envelope"
+        },
+        {
+          "id": 3,
+          "label": "github.com/Humza920",
+          "link": {
+            "href": "https://github.com/Humza920",
+            "tooltipString": "see_on_github"
+          },
+          "faIcon": "fa-brands fa-github"
+        }
+      ]
+    },
+
+    {
+      "id": 2,
+      "component": "ArticleText",
+      "locales": {
+        "en": { "title": "{{A little bit}} about me..." }
+      },
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "images/pictures/about-texts-image-1.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "locales": {
+            "en": {
+              "text": "<p>I’m a {{Mern-Stack Developer}} with a strong focus on {{React, Next.js, Node.js, Express, and MongoDB}}. I enjoy building real-world, scalable applications with clean architecture and professional UI.</p><p>I’ve worked on multiple projects including dashboards, e-commerce platforms, blogging systems, and authentication-based apps. My main goal is to write clean, maintainable code while continuously improving my logic-building and system design skills.</p><p>I’m always excited to learn, build, and collaborate on meaningful projects. [[Let’s build something great together!]]</p>"
+            }
+          }
+        }
+      ]
+    },
+
+    {
+      "id": 3,
+      "component": "ArticleInfoList",
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "locales": {
+        "en": { "title": "Personal {{interests}}" }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-code",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "{{Coding}} & Problem Solving",
+              "text": "Practicing JavaScript, backend logic, and real-world application architecture."
+            }
+          }
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-solid fa-dumbbell",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "{{Fitness}} & Gym",
+              "text": "Maintaining discipline and consistency through regular workouts."
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-solid fa-music",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "{{Singing}} & Music",
+              "text": "Exploring vocals as a passion alongside my tech journey."
+            }
+          }
+        },
+        {
+          "id": 4,
+          "faIcon": "fa-solid fa-baseball-bat-ball",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "{{Cricket}}",
+              "text": "Staying active and competitive through regular cricket sessions."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

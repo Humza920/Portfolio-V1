@@ -1,0 +1,26 @@
+{
+    "name": "Humza",
+
+    "profilePictureUrl": "images/pictures/Humza.png",
+    "resumePdfUrl": "",
+
+    "statusCircleVisible": true,
+    "statusCircleVariant": "available",
+    "statusCircleHoverMessage": "status_message_available_for_freelance",
+
+    "locales": {
+        "en": {
+            "localized_name": "Humza",
+            "localized_name_stylized": " [[Humza{{Rehman}}]]",
+            "status_message_available_for_freelance": "Available for Work!",
+            "roles": [
+                "Backend Developer",
+                "Frontend Developer",
+                "DevOps Engineer",
+                "Mern-Stack Developer"
+            ],
+            "name_pronunciation_ipa": "/Humza Rehman/",
+            "name_pronunciation_audio_url": "audio/english-name-pronunciation.mp3"
+        }
+    }
+}
